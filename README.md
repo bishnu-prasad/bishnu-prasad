@@ -34,6 +34,12 @@ I build fast, scalable production systems from raw hardware signals all the way 
 ## 🛠️ Tech Stack
 
 <div align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,ts,js,nextjs,react,tailwind,postgres,mongodb,sklearn,docker,git,github,vercel" alt="Tech Stack Icons" />
+</div>
+
+<br/>
+
+<div align="center">
 
 | Category | Technologies |
 | :--- | :--- |
@@ -64,18 +70,7 @@ I build fast, scalable production systems from raw hardware signals all the way 
 
 <div align="center">
   <a href="https://github.com/bishnu-prasad">
-    <img alt="Bishnu's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=bishnu-prasad&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="180px" />
-  </a>
-  <a href="https://github.com/bishnu-prasad">
-    <img alt="Bishnu's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bishnu-prasad&langs_count=8&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="180px" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/bishnu-prasad">
-    <img alt="Bishnu's Contribution Activity" src="https://github-readme-activity-graph.vercel.app/graph?username=bishnu-prasad&theme=tokyo-night&bg_color=0d1117&color=a5b4fc&line=6366f1&point=818cf8&area=true&hide_border=true&custom_title=Contribution%20Activity" width="97%" />
+    <img src="https://streak-stats.demolab.com?user=bishnu-prasad&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=818CF8&currStreakLabel=A5B4FC" alt="GitHub Streak Stats" />
   </a>
   <br/><br/>
   <img src="https://raw.githubusercontent.com/bishnu-prasad/bishnu-prasad/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="97%" />
