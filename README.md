@@ -20,7 +20,7 @@
 
 ## 👋 About Me
 
-I’m **Bishnuprasad Tripathy** — a **Software Engineer** at **Indio Networks**, specializing in **Full-Stack Engineering** and **Applied Machine Learning**.
+I’m **Bishnuprasad Tripathy** — a **Software Engineer** specializing in **Full-Stack Engineering** and **Applied Machine Learning**.
 
 I build fast, scalable production systems from raw hardware signals all the way to real-time dashboards—primarily working with **Python, FastAPI, PostgreSQL, ClickHouse, Next.js, React, and TypeScript**.
 
